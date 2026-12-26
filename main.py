@@ -4,7 +4,8 @@ import os
 
 LINE = (
     "Two drops left: just enough to prove you noticed the pot was empty "
-    "and chose hope over brewing. Please make a fresh pot next time."
+    "and chose hope over brewing. Please make a fresh pot next time — "
+    "hope is not a beverage."
 )
 
 
